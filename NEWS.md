@@ -37,6 +37,9 @@ for the time being.**
 *   Because the new core has been AGPLv3+ licensed, the rest of the project
     has switched to this license as well.
 
+*   Modified the SDL console to use the same rasterization primitives as
+    the LCD for full font rendering control.
+
 ## Changes in version 0.12.1
 
 **Released on 2026-05-03.**
